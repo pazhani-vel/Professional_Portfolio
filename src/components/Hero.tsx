@@ -33,7 +33,12 @@ function useTypingEffect(words: string[], speed = 90, pause = 1400) {
   return text;
 }
 
-const Arrow = ({delay,color}) => (
+interface ArrowProps {
+  delay: number;
+  color: string;
+}
+
+const Arrow = ({delay,color}: ArrowProps) => (
   <motion.div
     initial={{ opacity: 0 }}
     animate={{
